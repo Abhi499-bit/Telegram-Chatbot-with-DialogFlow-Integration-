@@ -1,2 +1,2 @@
-# Telegram-Chatbot-with-DialogFlow-Integration-
+# dialogflow-telegram-chatbot
 Backend for a Dialogflow chatbot
